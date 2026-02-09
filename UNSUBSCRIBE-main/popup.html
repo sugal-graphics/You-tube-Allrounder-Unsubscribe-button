@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 320px;
+      padding: 16px;
+      font-family: Arial, sans-serif;
+    }
+    h2 {
+      margin: 0 0 16px 0;
+      font-size: 18px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    #unsubAll {
+      background: #ff0000;
+      color: white;
+    }
+    #unsubAll:hover {
+      background: #cc0000;
+    }
+    #manual {
+      background: #065fd4;
+      color: white;
+    }
+    #manual:hover {
+      background: #0449a8;
+    }
+    #status {
+      margin-top: 16px;
+      padding: 10px;
+      border-radius: 4px;
+      font-size: 13px;
+      display: none;
+    }
+    .success {
+      background: #d4edda;
+      color: #155724;
+    }
+    .error {
+      background: #f8d7da;
+      color: #721c24;
+    }
+    .info {
+      background: #d1ecf1;
+      color: #0c5460;
+    }
+    .note {
+      font-size: 12px;
+      color: #666;
+      margin-top: 12px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <h2>YouTube Unsubscriber</h2>
+  
+  <button id="manual">Select Channels Manually</button>
+  <button id="unsubAll">Unsubscribe All</button>
+  
+  <div id="status"></div>
+  
+  <div class="note">
+    <strong>Note:</strong> Navigate to youtube.com/feed/channels first. This extension works by automating button clicks on that page.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
